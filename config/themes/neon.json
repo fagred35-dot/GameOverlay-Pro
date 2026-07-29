@@ -1,0 +1,22 @@
+{
+  "theme_name": "neon",
+  "author": "GameOverlay Pro Team",
+  "description": "Киберпанк-тема с неоновыми свечениями и насыщенными цветами",
+  "ui": {
+    "window_rounding": 10.0,
+    "frame_rounding": 6.0,
+    "border_size": 2.0,
+    "alpha": 0.85
+  },
+  "colors": {
+    "primary": [0.06, 0.04, 0.12, 0.90],
+    "secondary": [0.12, 0.08, 0.22, 0.85],
+    "accent": [1.00, 0.15, 0.80, 1.0],
+    "text": [0.95, 0.95, 1.00, 1.0],
+    "text_disabled": [0.60, 0.40, 0.70, 0.8],
+    "border": [0.00, 1.00, 0.90, 0.9],
+    "highlight": [0.00, 1.00, 0.90, 1.0],
+    "alert": [1.00, 0.20, 0.30, 1.0],
+    "success": [0.10, 1.00, 0.50, 1.0]
+  }
+}

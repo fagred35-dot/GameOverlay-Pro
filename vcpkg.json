@@ -1,0 +1,22 @@
+{
+  "name": "gameoverlay-pro",
+  "version-string": "1.0.0",
+  "description": "GameOverlay Pro — модульный геймерский оверлей (Always-On-Top, DirectX 11, ImGui, C++17/20)",
+  "homepage": "https://github.com/fagred35-dot/GameOverlay-Pro",
+  "license": "MIT",
+  "dependencies": [
+    "nlohmann-json",
+    {
+      "name": "imgui",
+      "features": [
+        "dx11-binding",
+        "win32-binding"
+      ]
+    },
+    "sol2",
+    "lua",
+    "curl",
+    "websocketpp",
+    "miniaudio"
+  ]
+}

@@ -1,0 +1,10 @@
+# GameOverlay Pro - Git Ignore
+build/
+*.log
+*.csv
+*.obj
+*.exe
+*.pdb
+*.user
+.vs/
+out/

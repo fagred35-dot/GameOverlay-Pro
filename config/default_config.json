@@ -1,0 +1,162 @@
+{
+  "app": {
+    "version": "1.0.0",
+    "fps_limit": 60,
+    "hide_from_capture": true,
+    "default_profile": "FPS_Gaming",
+    "theme": "dark",
+    "hotkeys": {
+      "toggle_editor": "Ctrl+Shift+E",
+      "toggle_click_through": "Ctrl+Shift+T",
+      "toggle_overlay": "Ctrl+Shift+O"
+    }
+  },
+  "profiles": {
+    "FPS_Gaming": {
+      "name": "FPS Gaming (Competitive)",
+      "description": "Профиль для соревновательных шутеров (CS2, Valorant, Apex Legends)",
+      "widgets": {
+        "crosshair": {
+          "enabled": true,
+          "style": "cross",
+          "x": 960,
+          "y": 540,
+          "size": 14.0,
+          "gap": 4.0,
+          "thickness": 2.0,
+          "color": [0.0, 1.0, 0.0, 0.95],
+          "outline": true,
+          "outline_color": [0.0, 0.0, 0.0, 1.0],
+          "monitor_id": 0
+        },
+        "fps_counter": {
+          "enabled": true,
+          "x": 20,
+          "y": 20,
+          "show_graph": true,
+          "show_min_max": true,
+          "show_01_low": true,
+          "color": [1.0, 0.9, 0.2, 1.0],
+          "monitor_id": 0
+        },
+        "system_monitor": {
+          "enabled": true,
+          "x": 20,
+          "y": 80,
+          "show_cpu": true,
+          "show_gpu": true,
+          "show_ram": true,
+          "show_network": true,
+          "color": [0.3, 0.8, 1.0, 0.9],
+          "monitor_id": 0
+        },
+        "kill_counter": {
+          "enabled": true,
+          "x": 20,
+          "y": 220,
+          "hotkey_add_kill": "Alt+K",
+          "hotkey_add_death": "Alt+D",
+          "hotkey_reset": "Alt+R",
+          "color": [1.0, 0.3, 0.3, 1.0],
+          "monitor_id": 0
+        },
+        "timer": {
+          "enabled": false,
+          "x": 800,
+          "y": 20,
+          "duration_sec": 45,
+          "alert_sound": "assets/sounds/alert.wav",
+          "color": [1.0, 0.5, 0.0, 1.0],
+          "monitor_id": 0
+        }
+      }
+    },
+    "Streaming": {
+      "name": "Streaming & Content Creation",
+      "description": "Профиль для стримеров на Twitch/YouTube",
+      "widgets": {
+        "twitch_chat": {
+          "enabled": true,
+          "x": 1500,
+          "y": 100,
+          "width": 400,
+          "height": 700,
+          "channel": "streamer_channel",
+          "show_badges": true,
+          "color": [0.6, 0.4, 1.0, 0.9],
+          "monitor_id": 0
+        },
+        "keyboard_display": {
+          "enabled": true,
+          "x": 1500,
+          "y": 820,
+          "show_mouse": true,
+          "color": [0.9, 0.9, 0.9, 0.85],
+          "monitor_id": 0
+        },
+        "stream_alerts": {
+          "enabled": true,
+          "x": 800,
+          "y": 150,
+          "duration_sec": 5,
+          "color": [1.0, 0.8, 0.2, 1.0],
+          "monitor_id": 0
+        },
+        "spotify": {
+          "enabled": true,
+          "x": 20,
+          "y": 950,
+          "color": [0.1, 0.8, 0.4, 0.95],
+          "monitor_id": 0
+        },
+        "clock": {
+          "enabled": true,
+          "x": 20,
+          "y": 20,
+          "format_24h": true,
+          "color": [1.0, 1.0, 1.0, 0.9],
+          "monitor_id": 0
+        }
+      }
+    },
+    "Desktop": {
+      "name": "Desktop Productivity",
+      "description": "Минималистичный профиль для повседневной работы на рабочем столе",
+      "widgets": {
+        "clock": {
+          "enabled": true,
+          "x": 1700,
+          "y": 30,
+          "format_24h": true,
+          "show_date": true,
+          "color": [0.9, 0.9, 0.9, 0.9],
+          "monitor_id": 0
+        },
+        "notes": {
+          "enabled": true,
+          "x": 1500,
+          "y": 120,
+          "width": 380,
+          "height": 250,
+          "text": "Заметки: проверить билд оверлея, запустить тест производительности PDH",
+          "color": [1.0, 0.95, 0.6, 0.9],
+          "monitor_id": 0
+        },
+        "calculator": {
+          "enabled": false,
+          "x": 1500,
+          "y": 400,
+          "color": [0.8, 0.8, 0.8, 0.95],
+          "monitor_id": 0
+        },
+        "stopwatch": {
+          "enabled": false,
+          "x": 1500,
+          "y": 700,
+          "color": [0.7, 0.9, 1.0, 0.9],
+          "monitor_id": 0
+        }
+      }
+    }
+  }
+}
